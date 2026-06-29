@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir \"c:\\\\Users\\\\qcome\\\\OneDrive\\\\Desktop\\\\dev\\\\Foyer_app\\\\foyer_app\\\\app\\\\lib\" 2>/dev/null; echo \"done\")",
+      "Bash(npx tsc *)",
+      "Bash(npm run *)",
+      "Bash(curl -s http://localhost:3000)",
+      "Bash(where npx *)",
+      "Bash(npx playwright *)",
+      "Bash(node \"C:/Users/qcome/AppData/Local/Temp/verify_foyer.mjs\")",
+      "Bash(node -e \"console.log\\(require.resolve\\('playwright'\\)\\)\")",
+      "Bash(node verify_foyer.mjs)"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\qcome\\OneDrive\\Desktop\\dev\\Foyer_app\\foyer_app\\app"
+    ]
+  }
+}
